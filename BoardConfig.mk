@@ -62,7 +62,7 @@ BOARD_NAND_PAGE_SIZE := 2048
 
 TARGET_USERIMAGES_USE_EXT2 := false
 
-BOARD_KERNEL_CMDLINE := mem=212M console=ttyDCC0 androidboot.hardware=qcom
+BOARD_KERNEL_CMDLINE := console=ttyDCC0 androidboot.hardware=qcom
 BOARD_EGL_CFG := device/qcom/$(TARGET_PRODUCT)/egl.cfg
 
 BOARD_NO_SPEAKER := true # msm7627_surf doesn't have speaker
